@@ -28,3 +28,5 @@ The proposed framework can address the complex issue of the application that are
 ![](https://github.com/parthoCarleton/Group_C_ipsiFramework/blob/docManuals/doc/html/Capture.PNG)
 
 Applications within OS domain will be able to communicate effectively without interacting with OS’s low-level APIs, also it is independent from using particular inter-process communication API that are exposed by the OS’s. Thus, making the application, operating systems independent.
+
+# Product Functions
