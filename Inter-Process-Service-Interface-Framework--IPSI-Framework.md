@@ -1,6 +1,5 @@
 # Introduction
 ## Scope and Intention 
-This document state the software requirement that address the problem statement of abstracting the complex low-level system’s communication protocol of Linux based operating system .
 
 We address the complex nature of using inter process communication protocol of Linux based operating system by developing a framework that abstracts the use of low-level system API’s that are exposed by the operating system. Thus, our framework will address the issue by stating interfacing API that will handles Operating systems’ communication protocols thereby abstracting the system and hardware dependent complexity in order to perform inter process interaction between applications.
 
