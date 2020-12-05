@@ -36,16 +36,16 @@ With SR application requesting for service request must register itself with IPS
 **Functional Requirements**:\
 For IPIS library to provide RPC functionality within its OSs domain it is highly depended on the functionality and the features that OS provide to perform IPC across its domain. Below we list the functional requirements for IPSI library to work effectively.
 
-* D-bus
+* D-bus: \
 D-bus is a software bus, inter-process communication (IPC), and remote procedure call (RPC) mechanism that allows communication between multiple processes running concurrently on the same machine. Overmentioned software bus is commonly used in OS powered by Linux kernel for its application to perform IPC. IPSI library currently relies on D-bus that should be the part of the OS on which IPSI library will be used.
 
-* Support for external dynamic libraries 
+* Support for external dynamic libraries: \
 IPSI library is shipped as shared library that will be supported for Linux kernel. Hence the OS with Linux kernel should allow use of external dynamic libraries.
 
-*  Hardware Support
+*  Hardware Support:\
 IPSI library is highly depended on LOs capability of supporting its application and its process on the hardware in which LOs is installed.
 
-*  Dynamic binding
+*  Dynamic binding: \
 SR and SP application will be able to use IPSI library by doing dynamic binding during application’s compilation process. Thus, the application and IPSI library are loosely coupled in this process of dynamic binding. 
 
 # Nonfunctional Requirements
