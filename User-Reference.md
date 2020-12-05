@@ -20,18 +20,18 @@ We address the complex nature of using inter process communication protocol of L
 # Product Description
 IPSI framework is a library that allows multiple applications to connect and perform service requests. This framework abstracts the complex low-level system’s communication protocol by revealing a simplified service interface that can be used by the applications to invoke service requests to other applications.
 
-The proposed framework can address the complex issue of the application that are bounded to use certain and specific communication protocol for their application interaction with other processes within the system. This issue can be resolve with the use of IPSI framework by abstracting OS’s inter-process communication protocol and allowing application to be independent of any OS’s specific inter-processing communication protocol
+The proposed framework can address the complex issue of the application that are bounded to use certain and specific communication protocol for their application interaction with other processes within the system. This issue can be resolved with the use of IPSI framework by abstracting OS’s inter-process communication protocol and allowing application to be independent of any OS’s specific inter-processing communication protocol
 
 ![](https://github.com/parthoCarleton/Group_C_ipsiFramework/blob/docManuals/doc/html/Capture.PNG)
 
 Applications within OS domain will be able to communicate effectively without interacting with OS’s low-level APIs, also it is independent from using particular inter-process communication API that are exposed by the OS’s. Thus, making the application, operating systems independent.
 
 # Functionality Overview
-IPSI library is capable to perform remote procedure call within the Operating system domain on which it is running on. Furthermore, the library bridges the inter-process interaction between multiple application by translating service request from the application to low-level OS’s specific IPC calls in order to achieve inter-process communication across multiple application. Below we mentioned the functional features that are provided by the IPSI library.\
+IPSI library is capable to perform remote procedure call within the Operating system domain on which it is running on. Furthermore, the library bridges the inter-process interaction between multiple applications by translating service request from the application to low-level OS’s specific IPC calls in order to achieve inter-process communication across multiple applications. Below, we mentioned the functional features that are provided by the IPSI library.\
 **Remote Procedure Call (RPC):** \
 IPSI library is capable of RPC calls requested by the SR application in order to request for the services provided by the SP application. The implementation involves invoking the services / functionality that are registered by the SP applications with the IPSI library. \
 **Stimulus/Response Sequences:**\
-With SR application requesting for service request must register itself with IPSI library. SP applications needs to register its unique set of services with IPSI library that can be used by the SR application. Each service request made by the SR application to the SP application are asynchronous in nature.
+With SR application requesting for service must register itself with IPSI library. SP applications needs to register its unique set of services with IPSI library that can be used by the SR application. Each service request made by the SR application to the SP application are asynchronous in nature.
 \
 **Functional Requirements**:\
 For IPIS library to provide RPC functionality within its OSs domain it is highly depended on the functionality and the features that OS provide to perform IPC across its domain. Below we list the functional requirements for IPSI library to work effectively.
