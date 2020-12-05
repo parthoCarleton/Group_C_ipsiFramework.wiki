@@ -82,3 +82,22 @@ Video Controller application wants to control multiple video-Graphics Console at
 
 
 ![](https://github.com/parthoCarleton/Group_C_ipsiFramework/blob/fixDocument/doc/html/demopic.png)
+
+# IPSI API Specification list
+
+*int ipsiConnectionType(char *appName, char *connectionType)***
+> This is an External API used by the application to register with IPSI library and specify its  role as "Caller"/"Server" along with a unique name.
+
+*int ipsiMethodCall(char *appName,char* methodName)*
+>This is an External API That will allow Service Requester to place service request.
+
+*int ipsiListen()*
+>This is an External API that will allow Service Provider to listen for service request. 
+
+*int ipsiRegisterFunction(void (*funPtr)(), char *methodName)***
+>This is an External API used to register callback functions for the services offered by the Service Provider.
+
+*void ipsi_close()***
+> This is an External API that will allow Service Provider application to stop listening to service request.
+
+***Note: For more detail information you can refer ipsi.h Header file in ipsi/inc or refer Doxygen manual in doc/ folder***
