@@ -26,7 +26,7 @@ make
 ``` 
 cd Group_C_ipsiFramework 
 sh runIPSI.sh
-Select "0. Build ipsi Shared library"
+Select "0. Build IPSI Shared library -libipsi.so"
 ```
 
 ***The library libipsi.so will be kept in ipsi/bin folder***
@@ -34,13 +34,13 @@ Select "0. Build ipsi Shared library"
 
 # Execute Unit Testing
 
-If you are executing the features of the project for the first time, it is likely that you will not have all the dependent packages to run the project features. Hence, it is advisable to execute option 3 in script menu or Press 'Y' and install the dependent packages. If you have already gone through these step then you can skip this step by pressing any key letter (apart for 'Y/y') and the script will execute the unit-test and produce result in console and will open Firefox browser to show Line coverage report.
+If you are executing the features of the project for the first time, it is unlikely that you will have all the dependent packages to run the project features. Hence, it is advisable to execute option 3 in script menu or Press 'Y' and install the dependent packages. If you have already gone through these step then you can skip this step by pressing any key letter (apart for 'Y/y') and the script will execute the unit-test and produce result in console and will open Firefox browser to show Line coverage report.
 
 To execute unit-Testing and see the LCOV report please follow below steps:
 ``` 
 cd Group_C_ipsiFramework 
 sh runIPSI.sh
-Select "2. Run Unit Test on IPSI framework
+Select "2. Run Unit Test on IPSI framework"
 ```
 
 
@@ -59,7 +59,16 @@ Developer should follow below steps to integrate libipsi.so with intended applic
 For developers , we have written Demo application that will give you an overview of using **libipsi.so** feature. This include the compilations technique and the usability of **libipsi.so**. Furthermore , we advice you to go though **demo** folder and understand how the application can integrate and use **libipsi.so's** features.
 
 # About Demo Application
-To better explain the usability of libipis.so we have developed Demo Application to showcase scenarios where the applications can benefit from using libipsi.so.
+To better explain the usability of libipis.so we have developed Demo Application to showcase scenarios where the applications can benefit from using libipsi.so.\
+***Note: To run the Demo application we recommend to run on freshly installed 20.04 LTS Ubuntu System.*** \
+
+To execute Demo Application follow below steps:
+``` 
+cd Group_C_ipsiFramework 
+sh runIPSI.sh
+Select "1. Demonstrate the capabilities of IPSI framework"
+```
+***Note: If you are executing the features of the project for the first time, it is unlikely that you will have all the dependent packages to run the project features. Hence, it is advisable to execute option 3 in script menu or Press 'Y' and install the dependent packages.***
 
 **Demo Applications**:\
 **Video Control Application (Controller)** : \
