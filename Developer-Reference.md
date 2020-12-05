@@ -60,7 +60,7 @@ For developers , we have written Demo application that will give you an overview
 
 # About Demo Application
 To better explain the usability of libipis.so we have developed Demo Application to showcase scenarios where the applications can benefit from using libipsi.so.\
-***Note: To run the Demo application we recommend you to execute it on freshly installed 20.04 LTS Ubuntu System.*** \
+***Note: To run the Demo application we recommend you to execute it on freshly installed 20.04 LTS Ubuntu System.*** 
 
 To execute Demo Application follow below steps:
 ``` 
