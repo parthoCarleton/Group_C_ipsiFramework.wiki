@@ -17,9 +17,6 @@ We address the complex nature of using inter process communication protocol of L
 |RPC	|Remote Procedure Call|
 |LOs	|Operating System with Linux Kernel Support|
 
-## Intended Audience
-This document is intended towards application developer aimed to use inter-process communication feature for two-way application interaction. Furthermore, the reader of the documents should be aware about the use of shared and static library in Linux environment and the behavior of their system while using our proposed framework.
-
 # Product Description
 IPSI framework is a library that allows multiple applications to connect and perform service requests. This framework abstracts the complex low-level system’s communication protocol by revealing a simplified service interface that can be used by the applications to invoke service requests to other applications.
 
