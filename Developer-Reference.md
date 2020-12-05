@@ -13,7 +13,7 @@ IPSI library depends upon:
 
 # Build Shared Library- libipsi.so
 To build libipsi.so you have 2 option: \
-**Note: Use 1st option only if you are sure that all the dependence are present in your system
+**Note: Use 1st option only if you are sure that all the dependence are present in your system, while
 2nd option will prompt you to install the dependence in your system before building** ***libipsi.so***
 
 > [Option 1st] Makefile:
@@ -33,9 +33,43 @@ Select "0. Build ipsi Shared library"
 
 
 # Execute Unit Testing
-To execute unitTesting and see the LCOV report please follow below steps 
+
+If you are executing the features of the project for the first time, it is likely that you will not have all the dependent packages to run the project features. Hence, it is advisable to execute option 3 in script menu or Press 'Y' and install the dependent packages. If you have already gone through these step then you can skip this step by pressing any key letter (apart for 'Y/y') and the script will execute the unit-test and produce result in console and will open Firefox browser to show Line coverage report.
+
+To execute unit-Testing and see the LCOV report please follow below steps:
+``` 
+cd Group_C_ipsiFramework 
+sh runIPSI.sh
+Select "2. Run Unit Test on IPSI framework
+```
+
 
 # API interface and integration
+As our product is a shared library (dynamic library) the integration of our library with application needs to be specified during the application's compilation time. \
+\
+Developer should follow below steps to integrate libipsi.so with intended application: 
+
+* Follow the steps above to build libipsi.so
+* IPSI library location : Currently found in ipsi/bin
+* IPSI header file, that contains IPSI API function declaration : Currently found in ipsi/inc
+* Place **ipsi.h** file in appropriate location where Application can use **libipsi.so** feature.
+* Should use **-lipsi.so** flag to compile the application along with **libipsi.so**
+ 
+> Note: \
+For developers , we have written Demo application that will give you an overview of using **libipsi.so** feature. This include the compilations technique and the usability of **libipsi.so**. Furthermore , we advice you to go though **demo** folder and understand how the application can integrate and use **libipsi.so's** features.
+
 # About Demo Application
-# Functionality Overview
-# Nonfunctional Consideration
+To better explain the usability of libipis.so we have developed Demo Application to showcase scenarios where the applications can benefit from using libipsi.so.
+
+**Demo Applications**:\
+**Video Control Application (Controller)** : \
+Application act as Service Requester (SR) that has the ability to control as the ability to Control the rendering of Video graphics that are rendered by other specialize application capable to render Graphics on Console.
+
+**Video Render Application (Service1 , Service2)**:\
+Application act as Service Provider (SP) that has the ability to render Video graphics that are controlled by Service Requester Application.
+
+**Scenarios**: \
+Video Controller application wants to control multiple video-Graphics Console at same time.
+
+
+![](https://github.com/parthoCarleton/Group_C_ipsiFramework/blob/fixDocument/doc/html/demopic.png)
