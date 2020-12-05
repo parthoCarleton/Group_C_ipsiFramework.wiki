@@ -34,7 +34,7 @@ IPSI library is capable of RPC calls requested by the SR application in order to
 With SR application requesting for service must register itself with IPSI library. SP applications needs to register its unique set of services with IPSI library that can be used by the SR application. Each service request made by the SR application to the SP application are asynchronous in nature.
 \
 **Functional Requirements**:\
-For IPIS library to provide RPC functionality within its OSs domain it is highly depended on the functionality and the features that OS provide to perform IPC across its domain. Below we list the functional requirements for IPSI library to work effectively.
+For IPSI library to provide RPC functionality within its OSs domain it is highly depended on the functionality and the features that OS provide to perform IPC across its domain. Below we list the functional requirements for IPSI library to work effectively.
 
 * D-bus: \
 D-bus is a software bus, inter-process communication (IPC), and remote procedure call (RPC) mechanism that allows communication between multiple processes running concurrently on the same machine. Overmentioned software bus is commonly used in OS powered by Linux kernel for its application to perform IPC. IPSI library currently relies on D-bus that should be the part of the OS on which IPSI library will be used.
