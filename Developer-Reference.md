@@ -97,7 +97,7 @@ Video Controller application wants to control multiple video-Graphics Console at
 *int ipsiRegisterFunction(void (*funPtr)(), char *methodName)***
 >This is an External API used to register callback functions for the services offered by the Service Provider.
 
-*void ipsi_close()***
+*void ipsi_close()**
 > This is an External API that will allow Service Provider application to stop listening to service request.
 
 ***Note: For more detail information you can refer ipsi.h Header file in ipsi/inc or refer Doxygen manual in doc/ folder***
