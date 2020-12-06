@@ -34,7 +34,7 @@ IPSI library is capable of RPC calls requested by the SR application in order to
 With SR application requesting for service must register itself with IPSI library. SP applications needs to register its unique set of services with IPSI library that can be used by the SR application. Each service request made by the SR application to the SP application are asynchronous in nature.
 \
 **Functional Requirements**:\
-For IPSI library to provide RPC functionality within its OSs domain it is highly depended on the functionality and the features that OS provide to perform IPC across its domain. Below we list the functional requirements for IPSI library to work effectively.
+For IPSI library to provide RPC functionality within its OSs domain, it is highly depended on the functionality and the features that OS provide to perform IPC across its domain. Below we list the functional requirements for IPSI library to work effectively.
 
 * D-bus: \
 D-bus is a software bus, inter-process communication (IPC), and remote procedure call (RPC) mechanism that allows communication between multiple processes running concurrently on the same machine. Overmentioned software bus is commonly used in OS powered by Linux kernel for its application to perform IPC. IPSI library currently relies on D-bus that should be the part of the OS on which IPSI library will be used.
@@ -60,7 +60,7 @@ Although, IPSI framework library is robust application and is capable to handle 
 IPSI library security relies on LOs’s Security infrastructure on which IPSI library will provide its functionality. Thus, any compromises on the LOs’s Security infrastructure will make IPSI framework vulnerable to potential hacks.
 
 **Asynchronous invocation of Service request**\
-The nature of Service request raised by the application will be asynchronous hence any delay in the execution of the service request depends upon the capability of dbus used on the LOs. Furthermore, the response for the completion of the service request is not supported hence the application that as performed service request will not get any acknowledgement for the successful completion of its service request.
+The nature of Service request raised by the application will be asynchronous hence any delay in the execution of the service request depends upon the capability of dbus used on the LOs. Furthermore, the response for the completion of the service request is not supported hence the application that has performed service request will not get any acknowledgement for the successful completion of its service request.
 
 **Service Request with Arguments support**\
 IPSI library do not support any functional arguments that can be passed along with service request. The request for such will be taken care for future development of IPSI library.
